@@ -1,4 +1,4 @@
-### Hi, Kato desu 👋
+### Hi, Kinoko desu 👋
 
 - 🌱 I’m currently learning binary security, Cryptography, algebraic combinatorics, and computational complexity.
 
