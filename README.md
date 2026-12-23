@@ -1,6 +1,6 @@
 ### Hi, Kato desu 👋
 
-- I am interested in binary security, Cryptography, algebraic combinatorics, and computational complexity.
+- 🌱 I’m currently learning binary security, Cryptography, algebraic combinatorics, and computational complexity.
 
 <div align="center">
   <img src=".github/banner.png" />
