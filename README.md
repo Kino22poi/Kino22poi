@@ -1,16 +1,18 @@
-<h1 align="center">Hi, Yuko desu 👋</h1>
+### Hi, Kato desu 👋
+
+- I am interested in binary security, Cryptography, algebraic combinatorics, and computational complexity.
 
 <div align="center">
   <img src=".github/banner.png" />
 </div>
 
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
 <div align="center">
   <img src="https://count.getloli.com/@:kinoko22?theme=gelbooru" height="180" alt=":name" />
 </div>
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,ubuntu,pytorch,matlab,mysql,docker" />
