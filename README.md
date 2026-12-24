@@ -1,6 +1,6 @@
 ### Hi, Kinoko desu 👋
 
-- 🌱 I’m currently learning binary security, Cryptography, algebraic combinatorics, and computational complexity.
+- 🌱 I’m currently learning binary security, cryptography, algebraic combinatorics, and computational complexity.
 
 <div align="center">
   <img src=".github/banner.png" />
