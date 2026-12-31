@@ -15,7 +15,7 @@
 ### 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=redhat,c,py,pytorch,matlab,mysql,docker&theme=light" />
+  <img src="https://skillicons.dev/icons?i=redhat,c,py,pytorch,matlab,mysql,docker" />
 </div>
 
 <!--
