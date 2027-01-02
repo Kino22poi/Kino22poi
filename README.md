@@ -1,6 +1,6 @@
 ### Hi, Kinoko desu 👋
 
-- 🌱 I’m currently learning cryptographic algorithms and binary fuzzing.
+- 🌱 I’m currently learning cryptographic systems and program analysis.
 
 <div align="center">
   <img src=".github/banner.png" />
