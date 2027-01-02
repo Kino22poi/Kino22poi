@@ -1,4 +1,4 @@
-### Hi, Kinoko desu 👋
+### Hi, Kiki desu 👋
 
 - 🌱 I’m currently learning cryptographic systems and program analysis.
 
@@ -19,7 +19,7 @@
 </div>
 
 <!--
-**Kino22poi/Kino22poi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**kino22poi/kino22poi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
